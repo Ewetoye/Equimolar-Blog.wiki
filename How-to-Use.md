@@ -79,4 +79,4 @@ There are two basic ways here: set the environment variable or type into run.py 
 Visit /writter endpoint. e.g `localhost:5000/writter`
 
 ### Editing an article
-Visit the article, if you are either the one who posted the article or you have an Editor rigth, you will get to see an edit button at the top of article, click it and edit as needed.
+Visit the article, if you are either the one who posted the article or you have an Editor right, you will get to see an edit button at the top of article, click it and edit as needed.
